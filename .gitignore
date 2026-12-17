@@ -1,0 +1,5 @@
+.vs/
+.claude/
+bin/
+obj/
+*.user
